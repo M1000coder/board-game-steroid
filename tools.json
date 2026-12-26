@@ -1,0 +1,182 @@
+[
+  {
+    "name": "Dice expected total",
+    "unit": "points",
+    "fields": [
+      {
+        "label": "Dice",
+        "default": 3.0
+      },
+      {
+        "label": "Sides",
+        "default": 6.0
+      }
+    ],
+    "expr": "a*(b+1)/2"
+  },
+  {
+    "name": "At least one six",
+    "unit": "%",
+    "fields": [
+      {
+        "label": "Dice",
+        "default": 3.0
+      }
+    ],
+    "expr": "100*(1-(5/6)**a)"
+  },
+  {
+    "name": "Win rate",
+    "unit": "%",
+    "fields": [
+      {
+        "label": "Wins",
+        "default": 14.0
+      },
+      {
+        "label": "Games",
+        "default": 32.0
+      }
+    ],
+    "expr": "a/b*100"
+  },
+  {
+    "name": "Elo expected score",
+    "unit": "points",
+    "fields": [
+      {
+        "label": "Your rating",
+        "default": 1500.0
+      },
+      {
+        "label": "Opponent",
+        "default": 1600.0
+      }
+    ],
+    "expr": "1/(1+10**((b-a)/400))"
+  },
+  {
+    "name": "Game night duration",
+    "unit": "minutes",
+    "fields": [
+      {
+        "label": "Games",
+        "default": 3.0
+      },
+      {
+        "label": "Minutes/game",
+        "default": 55.0
+      },
+      {
+        "label": "Breaks (min)",
+        "default": 20.0
+      }
+    ],
+    "expr": "a*b+c"
+  },
+  {
+    "name": "Snack budget",
+    "unit": "\u20ac/person",
+    "fields": [
+      {
+        "label": "Total (\u20ac)",
+        "default": 42.0
+      },
+      {
+        "label": "People",
+        "default": 5.0
+      }
+    ],
+    "expr": "a/b"
+  },
+  {
+    "name": "Card draw chance",
+    "unit": "%",
+    "fields": [
+      {
+        "label": "Wanted cards",
+        "default": 4.0
+      },
+      {
+        "label": "Deck",
+        "default": 52.0
+      }
+    ],
+    "expr": "a/b*100"
+  },
+  {
+    "name": "Score gap comeback",
+    "unit": "points/round",
+    "fields": [
+      {
+        "label": "Gap",
+        "default": 36.0
+      },
+      {
+        "label": "Rounds left",
+        "default": 6.0
+      }
+    ],
+    "expr": "a/b"
+  },
+  {
+    "name": "Collection shelf metres",
+    "unit": "m",
+    "fields": [
+      {
+        "label": "Games",
+        "default": 48.0
+      },
+      {
+        "label": "Width each (cm)",
+        "default": 7.0
+      }
+    ],
+    "expr": "a*b/100"
+  },
+  {
+    "name": "Cost per play",
+    "unit": "\u20ac/play",
+    "fields": [
+      {
+        "label": "Game (\u20ac)",
+        "default": 55.0
+      },
+      {
+        "label": "Plays",
+        "default": 22.0
+      }
+    ],
+    "expr": "a/b"
+  },
+  {
+    "name": "Player count fit",
+    "unit": "%",
+    "fields": [
+      {
+        "label": "Players",
+        "default": 5.0
+      },
+      {
+        "label": "Best max",
+        "default": 6.0
+      }
+    ],
+    "expr": "a/b*100"
+  },
+  {
+    "name": "Campaign sessions",
+    "unit": "sessions",
+    "fields": [
+      {
+        "label": "Total hours",
+        "default": 40.0
+      },
+      {
+        "label": "Hours/session",
+        "default": 3.0
+      }
+    ],
+    "expr": "a/b"
+  }
+]
